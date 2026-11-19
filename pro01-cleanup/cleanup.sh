@@ -2,7 +2,7 @@
 # cleanup.sh — оставляет 2 последние версии myapp, остальные удаляет
 set -euo pipefail
 
-PASSWORD="____"   # ВПИШИТЕ пароль
+PASSWORD="12345"   # ВПИШИТЕ пароль
 REPO="myapp-local"
 ART_URL="http://localhost:8081/artifactory"
 KEEP=2
