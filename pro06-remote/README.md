@@ -22,7 +22,7 @@
 Засеките время (ВПИШИТЕ пароль):
 
 ```bash
-time curl -s -u admin:____ -o /dev/null \
+time curl -s -u admin:aA12345! -o /dev/null \
   http://localhost:8081/artifactory/maven-central/junit/junit/4.13.2/junit-4.13.2.jar
 ```
 

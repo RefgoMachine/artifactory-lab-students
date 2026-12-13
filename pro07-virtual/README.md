@@ -20,7 +20,7 @@
 ## Шаг 2. Скачайте внешний пакет через virtual
 
 ```bash
-curl -s -u admin:ВАШ_ПАРОЛЬ -o /dev/null -w "%{http_code}\n" \
+curl -s -u admin:aA12345! -o /dev/null -w "%{http_code}\n" \
   http://localhost:8081/artifactory/myapp-all/junit/junit/4.13.2/junit-4.13.2.jar
 ```
 

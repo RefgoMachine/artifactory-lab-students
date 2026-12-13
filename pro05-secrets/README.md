@@ -30,7 +30,7 @@ curl умеет сам брать логин/пароль из файла `~/.ne
 cat > ~/.netrc <<EOF
 machine localhost
 login admin
-password ВАШ_ПАРОЛЬ
+password aA12345!
 EOF
 chmod 600 ~/.netrc
 ```
@@ -56,3 +56,4 @@ curl -n http://localhost:8081/artifactory/api/repositories
 
 **В отчёт:** изменённую строку из publish.sh, вывод `curl -n`,
 ответ на вопрос.
+

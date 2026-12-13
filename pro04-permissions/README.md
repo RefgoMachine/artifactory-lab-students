@@ -25,7 +25,7 @@
 
 ```bash
 echo "test" > test.txt
-curl -u developer:ПАРОЛЬ_DEVELOPER -T test.txt \
+curl -u developer:aA12345! -T test.txt \
   -w "\nHTTP-код: %{http_code}\n" \
   http://localhost:8081/artifactory/myapp-local/developer-test/test.txt
 ```
@@ -33,7 +33,7 @@ curl -u developer:ПАРОЛЬ_DEVELOPER -T test.txt \
 ## Шаг 4. Проверьте удаление (должно быть запрещено)
 
 ```bash
-curl -u developer:ПАРОЛЬ_DEVELOPER -X DELETE \
+curl -u developer:aA12345! -X DELETE \
   -w "\nHTTP-код: %{http_code}\n" \
   http://localhost:8081/artifactory/myapp-local/developer-test/test.txt
 ```

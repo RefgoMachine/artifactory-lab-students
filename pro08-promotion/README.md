@@ -18,7 +18,7 @@
 ```bash
 cd ../task06-build-app   # там живёт myapp/
 # соберите архив версии 1.2.0 (поменяйте VERSION и main.py), затем:
-curl -u admin:ВАШ_ПАРОЛЬ -T myapp-1.2.0.tar.gz \
+curl -u admin:aA12345! -T myapp-1.2.0.tar.gz \
   http://localhost:8081/artifactory/myapp-dev-local/myapp/1.2.0/myapp-1.2.0.tar.gz
 ```
 
@@ -28,10 +28,10 @@ curl -u admin:ВАШ_ПАРОЛЬ -T myapp-1.2.0.tar.gz \
 без пересборки: скачали из dev → загрузили в prod:
 
 ```bash
-curl -u admin:ВАШ_ПАРОЛЬ -o promo.tar.gz \
+curl -u admin:aA12345! -o promo.tar.gz \
   http://localhost:8081/artifactory/myapp-dev-local/myapp/1.2.0/myapp-1.2.0.tar.gz
 
-curl -u admin:ВАШ_ПАРОЛЬ -T promo.tar.gz \
+curl -u admin:aA12345! -T promo.tar.gz \
   http://localhost:8081/artifactory/myapp-prod-local/myapp/1.2.0/myapp-1.2.0.tar.gz
 ```
 
